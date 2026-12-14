@@ -1,0 +1,8 @@
+/// Path to the supplied vehicle CSV. The historical CSV is read from the same folder.
+expression CsvFilePath = "C:\Users\reemy\Desktop\DEPI\Tech\EV_Data_Cleaning_and_Modeling\EV_Data_Cleaning_and_Modeling\EV_Data_Cleaning_and_Modeling_Final\Data\Electric_Vehicle_Population_Data.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 4cf18013-118b-53ce-a390-e5d54433f61c
+
+	annotation PBI_ResultType = Text
+
+	annotation PBI_NavigationStepName = Navigation
+

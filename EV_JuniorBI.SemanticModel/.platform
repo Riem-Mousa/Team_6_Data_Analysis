@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "EV_JuniorBI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e35381aa-f56a-4887-bbb0-be03722f2e41"
+  }
+}

@@ -1,0 +1,37 @@
+/// One row per make and model combination. Use these columns to filter vehicles.
+table Dim_VehicleModel
+	lineageTag: b8f0b550-21a2-5033-bf56-20bd05a88c86
+
+	column 'Vehicle Model Key'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: ebf1682f-b65b-54e3-82bf-151ee292ae12
+		summarizeBy: none
+		sourceColumn: Vehicle Model Key
+
+	column Make
+		dataType: string
+		lineageTag: 81702b1d-5a80-5198-96d1-771fd817f61d
+		summarizeBy: none
+		sourceColumn: Make
+
+	column Model
+		dataType: string
+		lineageTag: b1a4ac29-5cf3-55c1-88a8-b77d3d0b1db6
+		summarizeBy: none
+		sourceColumn: Model
+
+	partition Dim_VehicleModel = m
+		mode: import
+		source =
+				let
+				    #"Selected Model Attributes" = Table.SelectColumns(EV_Cleaned, {"Vehicle Model Key", "Make", "Model"}),
+				    #"Distinct Vehicle Models" = Table.Distinct(#"Selected Model Attributes")
+				in
+				    #"Distinct Vehicle Models"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

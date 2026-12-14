@@ -1,0 +1,65 @@
+/// Kaggle v1. One row per transaction month, EV type and registration transaction type for WA residence. Counts are source transaction rows.
+table Fact_RegistrationMonthly
+	lineageTag: 1d76ff25-727d-5b9b-892c-421ae06c6de6
+
+	column 'Month Index'
+		dataType: int64
+		isHidden
+		lineageTag: 3418b091-55c1-5f04-b18a-681695ec36c6
+		summarizeBy: none
+		sourceColumn: Month Index
+
+	column 'Month Start'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: a2f2bddd-d4f6-5525-8e00-6973b1c8e648
+		summarizeBy: none
+		sourceColumn: Month Start
+
+		changedProperty = IsHidden
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Electric Vehicle Type'
+		dataType: string
+		isHidden
+		lineageTag: 4824e71c-bda1-5998-99c3-b251935f55d2
+		summarizeBy: none
+		sourceColumn: Electric Vehicle Type
+
+	column 'Transaction Type'
+		dataType: string
+		lineageTag: 76acdc24-34dc-5b0f-a72a-82968e0a4a22
+		summarizeBy: none
+		sourceColumn: Transaction Type
+
+		changedProperty = IsHidden
+
+	column 'Transaction Rows'
+		dataType: int64
+		lineageTag: ebb33cac-420d-578c-b8f7-18bd7abc1337
+		summarizeBy: none
+		sourceColumn: Transaction Rows
+
+		changedProperty = IsHidden
+
+	partition Fact_RegistrationMonthly = m
+		mode: import
+		source =
+				let
+				    VehiclePath = Text.Trim(Text.Trim(CsvFilePath), Character.FromNumber(34)),
+				    FolderPath = Text.BeforeDelimiter(VehiclePath, "\", {0, RelativePosition.FromEnd}),
+				    Source = Csv.Document(File.Contents(FolderPath & "\Washington_EV_Registration_Monthly.csv"),
+				        [Delimiter = ",", Columns = 5, Encoding = 65001, QuoteStyle = QuoteStyle.Csv, ExtraValues = ExtraValues.Error]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Headers, {
+				        {"Month Index", Int64.Type}, {"Month Start", type date}, {"Electric Vehicle Type", type text},
+				        {"Transaction Type", type text}, {"Transaction Rows", Int64.Type}}, "en-US"),
+				    #"Renamed Columns" = Table.RenameColumns(Typed,{{"Month Index", "Month Index"}, {"Transaction Rows", "Transaction Rows"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

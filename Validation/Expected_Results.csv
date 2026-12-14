@@ -1,0 +1,59 @@
+﻿Check,Expected
+Total Vehicles,194232
+Unique vehicle IDs,194232
+BEV Vehicles,152179
+PHEV Vehicles,42053
+BEV Share,0.783491
+PHEV Share,0.216509
+Model year 2023,59665
+Model year 2023 BEV,52165
+Model year 2023 PHEV,7500
+Model year 2023 and BEV filter,52165
+Tesla vehicles,85320
+Tesla Model Y BEV,40169
+Washington addresses,193800
+"Seattle, King County, WA",31797
+Vehicles with Reported Range,89594
+Electric Range Coverage,0.461273
+Average Reported Electric Range,118.8773
+Vehicles with Available MSRP,3331
+Base MSRP Coverage,0.01715
+Average Available Base MSRP,57069.6097
+Dim_ModelYear rows,22
+Dim_VehicleType rows,2
+Dim_VehicleModel rows,151
+Dim_Location rows,1182
+Distinct Makes,42
+Distinct Vehicle Models,151
+Top 5 Makes Share,0.684856
+Washington Address Vehicles,193800
+Outside Washington Address Vehicles,432
+Vehicles with Coordinates,194219
+CAFV Eligible Vehicles,68816
+CAFV Not Eligible Vehicles,20780
+CAFV Unknown Vehicles,104636
+CAFV Eligible Share of Known,0.76807
+CAFV Unknown Share,0.538717
+Median Reported Electric Range,75.0
+Median Available Base MSRP,59900
+Registration Transaction Rows,319033
+Original Registration Rows,99599
+Registration 2020,71749
+Registration 2021 partial,41361
+Registration 2021 prior matching months,30206
+Registration 2021 YoY change,11155
+Registration 2021 YoY,0.369297
+Registration 2010 has no prior,1
+Historical BEV rows,221274
+Historical PHEV rows,97759
+Range unknown relationship,104638
+Range 250+ relationship,9615
+MSRP unknown relationship,190901
+MSRP 100k+ relationship,52
+CAFV relationship,68816
+Range bands row count,7
+MSRP bands row count,5
+CAFV dimension row count,3
+Registration month row count,138
+Registration fact row count,726
+Registration type row count,3

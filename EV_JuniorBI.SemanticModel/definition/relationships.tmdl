@@ -1,0 +1,40 @@
+relationship 5b2a3030-a076-5ba1-82be-d8618ba86be2
+	fromColumn: EV_Cleaned.'Model Year'
+	toColumn: Dim_ModelYear.'Model Year'
+
+relationship 03d67797-32d4-56b1-9565-3220ee9526d9
+	fromColumn: EV_Cleaned.'Electric Vehicle Type'
+	toColumn: Dim_VehicleType.'Electric Vehicle Type'
+
+relationship 6d42d243-0910-54f7-9f57-a0b19314e4a1
+	fromColumn: EV_Cleaned.'Vehicle Model Key'
+	toColumn: Dim_VehicleModel.'Vehicle Model Key'
+
+relationship 7285a60e-98c2-5f8a-8536-7571fdf62aca
+	fromColumn: EV_Cleaned.'Location Key'
+	toColumn: Dim_Location.'Location Key'
+
+relationship c17911c4-d2cb-5e5f-baa5-35ab215ffe9f
+	fromColumn: EV_Cleaned.'Range Band ID'
+	toColumn: Dim_RangeBand.'Range Band ID'
+
+relationship 4e5e99eb-a734-549a-a6a4-e3caf2e43d24
+	fromColumn: EV_Cleaned.'MSRP Band ID'
+	toColumn: Dim_MSRPBand.'MSRP Band ID'
+
+relationship 9341c851-1b95-5574-a377-03d076a1edb1
+	fromColumn: EV_Cleaned.'Clean Alternative Fuel Vehicle (CAFV) Eligibility'
+	toColumn: Dim_CAFV.'Clean Alternative Fuel Vehicle (CAFV) Eligibility'
+
+relationship ee5329c5-ed76-5b26-b94e-4fa35b451032
+	fromColumn: Fact_RegistrationMonthly.'Month Index'
+	toColumn: Dim_RegistrationMonth.'Month Index'
+
+relationship 052325e7-2ee6-519d-b7ce-83dd101abe5a
+	fromColumn: Fact_RegistrationMonthly.'Transaction Type'
+	toColumn: Dim_RegistrationType.'Transaction Type'
+
+relationship 8a37c4d1-9943-545b-bc36-1d674ca9b484
+	fromColumn: Fact_RegistrationMonthly.'Electric Vehicle Type'
+	toColumn: Dim_VehicleType.'Electric Vehicle Type'
+

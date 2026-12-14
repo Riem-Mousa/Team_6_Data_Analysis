@@ -1,0 +1,179 @@
+// Run after Refresh. Each row should show PASS.
+EVALUATE
+UNION (
+    VAR Actual0 = [Total Vehicles]
+    RETURN ROW ( "Check", "Total Vehicles", "Actual", Actual0, "Expected", 194232,
+        "Result", IF ( NOT ISBLANK ( Actual0 ) && ABS ( Actual0 - 194232 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual1 = DISTINCTCOUNT('EV_Cleaned'[DOL Vehicle ID])
+    RETURN ROW ( "Check", "Unique vehicle IDs", "Actual", Actual1, "Expected", 194232,
+        "Result", IF ( NOT ISBLANK ( Actual1 ) && ABS ( Actual1 - 194232 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual2 = [BEV Vehicles]
+    RETURN ROW ( "Check", "BEV Vehicles", "Actual", Actual2, "Expected", 152179,
+        "Result", IF ( NOT ISBLANK ( Actual2 ) && ABS ( Actual2 - 152179 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual3 = [PHEV Vehicles]
+    RETURN ROW ( "Check", "PHEV Vehicles", "Actual", Actual3, "Expected", 42053,
+        "Result", IF ( NOT ISBLANK ( Actual3 ) && ABS ( Actual3 - 42053 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual4 = ROUND([BEV Share], 6)
+    RETURN ROW ( "Check", "BEV Share", "Actual", Actual4, "Expected", 0.783491,
+        "Result", IF ( NOT ISBLANK ( Actual4 ) && ABS ( Actual4 - 0.783491 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual5 = ROUND([PHEV Share], 6)
+    RETURN ROW ( "Check", "PHEV Share", "Actual", Actual5, "Expected", 0.216509,
+        "Result", IF ( NOT ISBLANK ( Actual5 ) && ABS ( Actual5 - 0.216509 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual6 = CALCULATE([Total Vehicles], 'Dim_ModelYear'[Model Year] = 2023)
+    RETURN ROW ( "Check", "Model year 2023", "Actual", Actual6, "Expected", 59665,
+        "Result", IF ( NOT ISBLANK ( Actual6 ) && ABS ( Actual6 - 59665 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual7 = CALCULATE([BEV Vehicles], 'Dim_ModelYear'[Model Year] = 2023)
+    RETURN ROW ( "Check", "Model year 2023 BEV", "Actual", Actual7, "Expected", 52165,
+        "Result", IF ( NOT ISBLANK ( Actual7 ) && ABS ( Actual7 - 52165 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual8 = CALCULATE([PHEV Vehicles], 'Dim_ModelYear'[Model Year] = 2023)
+    RETURN ROW ( "Check", "Model year 2023 PHEV", "Actual", Actual8, "Expected", 7500,
+        "Result", IF ( NOT ISBLANK ( Actual8 ) && ABS ( Actual8 - 7500 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual9 = CALCULATE([Total Vehicles], 'Dim_ModelYear'[Model Year] = 2023, 'Dim_VehicleType'[Type Code] = "BEV")
+    RETURN ROW ( "Check", "Model year 2023 and BEV filter", "Actual", Actual9, "Expected", 52165,
+        "Result", IF ( NOT ISBLANK ( Actual9 ) && ABS ( Actual9 - 52165 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual10 = CALCULATE([Total Vehicles], 'Dim_VehicleModel'[Make] = "TESLA")
+    RETURN ROW ( "Check", "Tesla vehicles", "Actual", Actual10, "Expected", 85320,
+        "Result", IF ( NOT ISBLANK ( Actual10 ) && ABS ( Actual10 - 85320 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual11 = CALCULATE([Total Vehicles], 'Dim_VehicleModel'[Make] = "TESLA", 'Dim_VehicleModel'[Model] = "MODEL Y", 'Dim_VehicleType'[Type Code] = "BEV")
+    RETURN ROW ( "Check", "Tesla Model Y BEV", "Actual", Actual11, "Expected", 40169,
+        "Result", IF ( NOT ISBLANK ( Actual11 ) && ABS ( Actual11 - 40169 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual12 = CALCULATE([Total Vehicles], 'Dim_Location'[State] = "WA")
+    RETURN ROW ( "Check", "Washington addresses", "Actual", Actual12, "Expected", 193800,
+        "Result", IF ( NOT ISBLANK ( Actual12 ) && ABS ( Actual12 - 193800 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual13 = CALCULATE([Total Vehicles], 'Dim_Location'[State] = "WA", 'Dim_Location'[County] = "King", 'Dim_Location'[City] = "Seattle")
+    RETURN ROW ( "Check", "Seattle, King County, WA", "Actual", Actual13, "Expected", 31797,
+        "Result", IF ( NOT ISBLANK ( Actual13 ) && ABS ( Actual13 - 31797 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual14 = [Vehicles with Reported Range]
+    RETURN ROW ( "Check", "Vehicles with Reported Range", "Actual", Actual14, "Expected", 89594,
+        "Result", IF ( NOT ISBLANK ( Actual14 ) && ABS ( Actual14 - 89594 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual15 = ROUND([Electric Range Coverage], 6)
+    RETURN ROW ( "Check", "Electric Range Coverage", "Actual", Actual15, "Expected", 0.461273,
+        "Result", IF ( NOT ISBLANK ( Actual15 ) && ABS ( Actual15 - 0.461273 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual16 = ROUND([Average Reported Electric Range], 4)
+    RETURN ROW ( "Check", "Average Reported Electric Range", "Actual", Actual16, "Expected", 118.8773,
+        "Result", IF ( NOT ISBLANK ( Actual16 ) && ABS ( Actual16 - 118.8773 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual17 = [Vehicles with Available MSRP]
+    RETURN ROW ( "Check", "Vehicles with Available MSRP", "Actual", Actual17, "Expected", 3331,
+        "Result", IF ( NOT ISBLANK ( Actual17 ) && ABS ( Actual17 - 3331 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual18 = ROUND([Base MSRP Coverage], 6)
+    RETURN ROW ( "Check", "Base MSRP Coverage", "Actual", Actual18, "Expected", 0.01715,
+        "Result", IF ( NOT ISBLANK ( Actual18 ) && ABS ( Actual18 - 0.01715 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual19 = ROUND([Average Available Base MSRP], 4)
+    RETURN ROW ( "Check", "Average Available Base MSRP", "Actual", Actual19, "Expected", 57069.6097,
+        "Result", IF ( NOT ISBLANK ( Actual19 ) && ABS ( Actual19 - 57069.6097 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual20 = COUNTROWS('Dim_ModelYear')
+    RETURN ROW ( "Check", "Dim_ModelYear rows", "Actual", Actual20, "Expected", 22,
+        "Result", IF ( NOT ISBLANK ( Actual20 ) && ABS ( Actual20 - 22 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual21 = COUNTROWS('Dim_VehicleType')
+    RETURN ROW ( "Check", "Dim_VehicleType rows", "Actual", Actual21, "Expected", 2,
+        "Result", IF ( NOT ISBLANK ( Actual21 ) && ABS ( Actual21 - 2 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual22 = COUNTROWS('Dim_VehicleModel')
+    RETURN ROW ( "Check", "Dim_VehicleModel rows", "Actual", Actual22, "Expected", 151,
+        "Result", IF ( NOT ISBLANK ( Actual22 ) && ABS ( Actual22 - 151 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual23 = COUNTROWS('Dim_Location')
+    RETURN ROW ( "Check", "Dim_Location rows", "Actual", Actual23, "Expected", 1182,
+        "Result", IF ( NOT ISBLANK ( Actual23 ) && ABS ( Actual23 - 1182 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual24 = [Distinct Makes]
+    RETURN ROW ( "Check", "Distinct Makes", "Actual", Actual24, "Expected", 42,
+        "Result", IF ( NOT ISBLANK ( Actual24 ) && ABS ( Actual24 - 42 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual25 = [Distinct Vehicle Models]
+    RETURN ROW ( "Check", "Distinct Vehicle Models", "Actual", Actual25, "Expected", 151,
+        "Result", IF ( NOT ISBLANK ( Actual25 ) && ABS ( Actual25 - 151 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual26 = ROUND([Top 5 Makes Share], 6)
+    RETURN ROW ( "Check", "Top 5 Makes Share", "Actual", Actual26, "Expected", 0.684856,
+        "Result", IF ( NOT ISBLANK ( Actual26 ) && ABS ( Actual26 - 0.684856 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual27 = [Washington Address Vehicles]
+    RETURN ROW ( "Check", "Washington Address Vehicles", "Actual", Actual27, "Expected", 193800,
+        "Result", IF ( NOT ISBLANK ( Actual27 ) && ABS ( Actual27 - 193800 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual28 = [Outside Washington Address Vehicles]
+    RETURN ROW ( "Check", "Outside Washington Address Vehicles", "Actual", Actual28, "Expected", 432,
+        "Result", IF ( NOT ISBLANK ( Actual28 ) && ABS ( Actual28 - 432 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual29 = [Vehicles with Coordinates]
+    RETURN ROW ( "Check", "Vehicles with Coordinates", "Actual", Actual29, "Expected", 194219,
+        "Result", IF ( NOT ISBLANK ( Actual29 ) && ABS ( Actual29 - 194219 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual30 = [CAFV Eligible Vehicles]
+    RETURN ROW ( "Check", "CAFV Eligible Vehicles", "Actual", Actual30, "Expected", 68816,
+        "Result", IF ( NOT ISBLANK ( Actual30 ) && ABS ( Actual30 - 68816 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual31 = [CAFV Not Eligible Vehicles]
+    RETURN ROW ( "Check", "CAFV Not Eligible Vehicles", "Actual", Actual31, "Expected", 20780,
+        "Result", IF ( NOT ISBLANK ( Actual31 ) && ABS ( Actual31 - 20780 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual32 = [CAFV Unknown Vehicles]
+    RETURN ROW ( "Check", "CAFV Unknown Vehicles", "Actual", Actual32, "Expected", 104636,
+        "Result", IF ( NOT ISBLANK ( Actual32 ) && ABS ( Actual32 - 104636 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual33 = ROUND([CAFV Eligible Share of Known], 6)
+    RETURN ROW ( "Check", "CAFV Eligible Share of Known", "Actual", Actual33, "Expected", 0.76807,
+        "Result", IF ( NOT ISBLANK ( Actual33 ) && ABS ( Actual33 - 0.76807 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual34 = ROUND([CAFV Unknown Share], 6)
+    RETURN ROW ( "Check", "CAFV Unknown Share", "Actual", Actual34, "Expected", 0.538717,
+        "Result", IF ( NOT ISBLANK ( Actual34 ) && ABS ( Actual34 - 0.538717 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual35 = [Median Reported Electric Range]
+    RETURN ROW ( "Check", "Median Reported Electric Range", "Actual", Actual35, "Expected", 75.0,
+        "Result", IF ( NOT ISBLANK ( Actual35 ) && ABS ( Actual35 - 75.0 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual36 = [Median Available Base MSRP]
+    RETURN ROW ( "Check", "Median Available Base MSRP", "Actual", Actual36, "Expected", 59900,
+        "Result", IF ( NOT ISBLANK ( Actual36 ) && ABS ( Actual36 - 59900 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual37 = [Registration Transaction Rows]
+    RETURN ROW ( "Check", "Registration Transaction Rows", "Actual", Actual37, "Expected", 319033,
+        "Result", IF ( NOT ISBLANK ( Actual37 ) && ABS ( Actual37 - 319033 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual38 = [Original Registration Rows]
+    RETURN ROW ( "Check", "Original Registration Rows", "Actual", Actual38, "Expected", 99599,
+        "Result", IF ( NOT ISBLANK ( Actual38 ) && ABS ( Actual38 - 99599 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual39 = CALCULATE([Registration Transaction Rows], 'Dim_RegistrationMonth'[Registration Year] = 2020)
+    RETURN ROW ( "Check", "Registration 2020", "Actual", Actual39, "Expected", 71749,
+        "Result", IF ( NOT ISBLANK ( Actual39 ) && ABS ( Actual39 - 71749 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual40 = CALCULATE([Registration Transaction Rows], 'Dim_RegistrationMonth'[Registration Year] = 2021)
+    RETURN ROW ( "Check", "Registration 2021 partial", "Actual", Actual40, "Expected", 41361,
+        "Result", IF ( NOT ISBLANK ( Actual40 ) && ABS ( Actual40 - 41361 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual41 = CALCULATE([Registration Rows Prior Year], 'Dim_RegistrationMonth'[Registration Year] = 2021)
+    RETURN ROW ( "Check", "Registration 2021 prior matching months", "Actual", Actual41, "Expected", 30206,
+        "Result", IF ( NOT ISBLANK ( Actual41 ) && ABS ( Actual41 - 30206 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual42 = CALCULATE([Registration Rows YoY Change], 'Dim_RegistrationMonth'[Registration Year] = 2021)
+    RETURN ROW ( "Check", "Registration 2021 YoY change", "Actual", Actual42, "Expected", 11155,
+        "Result", IF ( NOT ISBLANK ( Actual42 ) && ABS ( Actual42 - 11155 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual43 = ROUND(CALCULATE([Registration Rows YoY %], 'Dim_RegistrationMonth'[Registration Year] = 2021), 6)
+    RETURN ROW ( "Check", "Registration 2021 YoY", "Actual", Actual43, "Expected", 0.369297,
+        "Result", IF ( NOT ISBLANK ( Actual43 ) && ABS ( Actual43 - 0.369297 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual44 = IF(ISBLANK(CALCULATE([Registration Rows Prior Year], 'Dim_RegistrationMonth'[Registration Year] = 2010)), 1, 0)
+    RETURN ROW ( "Check", "Registration 2010 has no prior", "Actual", Actual44, "Expected", 1,
+        "Result", IF ( NOT ISBLANK ( Actual44 ) && ABS ( Actual44 - 1 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual45 = CALCULATE([Registration Transaction Rows], 'Dim_VehicleType'[Type Code] = "BEV")
+    RETURN ROW ( "Check", "Historical BEV rows", "Actual", Actual45, "Expected", 221274,
+        "Result", IF ( NOT ISBLANK ( Actual45 ) && ABS ( Actual45 - 221274 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual46 = CALCULATE([Registration Transaction Rows], 'Dim_VehicleType'[Type Code] = "PHEV")
+    RETURN ROW ( "Check", "Historical PHEV rows", "Actual", Actual46, "Expected", 97759,
+        "Result", IF ( NOT ISBLANK ( Actual46 ) && ABS ( Actual46 - 97759 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual47 = CALCULATE([Total Vehicles], 'Dim_RangeBand'[Range Band] = "Unknown")
+    RETURN ROW ( "Check", "Range unknown relationship", "Actual", Actual47, "Expected", 104638,
+        "Result", IF ( NOT ISBLANK ( Actual47 ) && ABS ( Actual47 - 104638 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual48 = CALCULATE([Total Vehicles], 'Dim_RangeBand'[Range Band] = "250+ mi")
+    RETURN ROW ( "Check", "Range 250+ relationship", "Actual", Actual48, "Expected", 9615,
+        "Result", IF ( NOT ISBLANK ( Actual48 ) && ABS ( Actual48 - 9615 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual49 = CALCULATE([Total Vehicles], 'Dim_MSRPBand'[MSRP Band] = "Unknown")
+    RETURN ROW ( "Check", "MSRP unknown relationship", "Actual", Actual49, "Expected", 190901,
+        "Result", IF ( NOT ISBLANK ( Actual49 ) && ABS ( Actual49 - 190901 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual50 = CALCULATE([Total Vehicles], 'Dim_MSRPBand'[MSRP Band] = "$100,000+")
+    RETURN ROW ( "Check", "MSRP 100k+ relationship", "Actual", Actual50, "Expected", 52,
+        "Result", IF ( NOT ISBLANK ( Actual50 ) && ABS ( Actual50 - 52 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual51 = CALCULATE([Total Vehicles], 'Dim_CAFV'[Eligibility Status] = "Eligible")
+    RETURN ROW ( "Check", "CAFV relationship", "Actual", Actual51, "Expected", 68816,
+        "Result", IF ( NOT ISBLANK ( Actual51 ) && ABS ( Actual51 - 68816 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual52 = COUNTROWS('Dim_RangeBand')
+    RETURN ROW ( "Check", "Range bands row count", "Actual", Actual52, "Expected", 7,
+        "Result", IF ( NOT ISBLANK ( Actual52 ) && ABS ( Actual52 - 7 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual53 = COUNTROWS('Dim_MSRPBand')
+    RETURN ROW ( "Check", "MSRP bands row count", "Actual", Actual53, "Expected", 5,
+        "Result", IF ( NOT ISBLANK ( Actual53 ) && ABS ( Actual53 - 5 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual54 = COUNTROWS('Dim_CAFV')
+    RETURN ROW ( "Check", "CAFV dimension row count", "Actual", Actual54, "Expected", 3,
+        "Result", IF ( NOT ISBLANK ( Actual54 ) && ABS ( Actual54 - 3 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual55 = COUNTROWS('Dim_RegistrationMonth')
+    RETURN ROW ( "Check", "Registration month row count", "Actual", Actual55, "Expected", 138,
+        "Result", IF ( NOT ISBLANK ( Actual55 ) && ABS ( Actual55 - 138 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual56 = COUNTROWS('Fact_RegistrationMonthly')
+    RETURN ROW ( "Check", "Registration fact row count", "Actual", Actual56, "Expected", 726,
+        "Result", IF ( NOT ISBLANK ( Actual56 ) && ABS ( Actual56 - 726 ) < 0.00000001, "PASS", "FAIL" ) ),
+    VAR Actual57 = COUNTROWS('Dim_RegistrationType')
+    RETURN ROW ( "Check", "Registration type row count", "Actual", Actual57, "Expected", 3,
+        "Result", IF ( NOT ISBLANK ( Actual57 ) && ABS ( Actual57 - 3 ) < 0.00000001, "PASS", "FAIL" ) )
+)
+ORDER BY [Check]

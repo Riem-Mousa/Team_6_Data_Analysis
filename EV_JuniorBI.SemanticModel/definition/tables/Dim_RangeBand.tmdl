@@ -1,0 +1,47 @@
+/// Ordered bands for Electric Range, with an explicit Unknown category.
+table Dim_RangeBand
+	lineageTag: 17933272-40df-56ec-8577-dd9f1a8b8747
+
+	column 'Range Band ID'
+		dataType: int64
+		isHidden
+		isKey
+		lineageTag: f83c933e-cb29-5cba-9945-a8bc518f9121
+		summarizeBy: none
+		sourceColumn: Range Band ID
+
+	column 'Range Band'
+		dataType: string
+		lineageTag: 3ab1f18d-af64-52ce-a043-9fedc37dbea8
+		summarizeBy: none
+		sourceColumn: Range Band
+		sortByColumn: 'Band Order'
+
+		changedProperty = SortByColumn
+
+	column 'Band Order'
+		dataType: int64
+		isHidden
+		lineageTag: 618bf517-2683-5142-b7ea-0f1424f60842
+		summarizeBy: none
+		sourceColumn: Band Order
+
+	partition Dim_RangeBand = m
+		mode: import
+		source =
+				let
+				    Labels = #table({"Range Band ID", "Range Band", "Band Order"}, {
+				        {1, "1–49 mi", 1},
+				        {2, "50–99 mi", 2},
+				        {3, "100–149 mi", 3},
+				        {4, "150–199 mi", 4},
+				        {5, "200–249 mi", 5},
+				        {6, "250+ mi", 6},
+				        {0, "Unknown", 7}
+				    }),
+				    Typed = Table.TransformColumnTypes(Labels, {{"Range Band ID", Int64.Type}, {"Range Band", type text}, {"Band Order", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

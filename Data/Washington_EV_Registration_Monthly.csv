@@ -1,0 +1,727 @@
+﻿Month Index,Month Start,Electric Vehicle Type,Transaction Type,Transaction Rows
+24120,2010-01-01,Battery Electric Vehicle (BEV),Registration Renewal,1
+24121,2010-02-01,Battery Electric Vehicle (BEV),Original Registration,1
+24121,2010-02-01,Battery Electric Vehicle (BEV),Registration Renewal,4
+24122,2010-03-01,Battery Electric Vehicle (BEV),Original Registration,2
+24122,2010-03-01,Battery Electric Vehicle (BEV),Registration Renewal,12
+24123,2010-04-01,Battery Electric Vehicle (BEV),Original Registration,2
+24123,2010-04-01,Battery Electric Vehicle (BEV),Registration Renewal,7
+24124,2010-05-01,Battery Electric Vehicle (BEV),Original Registration,2
+24124,2010-05-01,Battery Electric Vehicle (BEV),Registration Renewal,3
+24124,2010-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24125,2010-06-01,Battery Electric Vehicle (BEV),Original Registration,1
+24125,2010-06-01,Battery Electric Vehicle (BEV),Registration Renewal,2
+24126,2010-07-01,Battery Electric Vehicle (BEV),Original Registration,2
+24126,2010-07-01,Battery Electric Vehicle (BEV),Registration Renewal,9
+24127,2010-08-01,Battery Electric Vehicle (BEV),Original Registration,2
+24127,2010-08-01,Battery Electric Vehicle (BEV),Registration Renewal,7
+24128,2010-09-01,Battery Electric Vehicle (BEV),Original Registration,1
+24128,2010-09-01,Battery Electric Vehicle (BEV),Registration Renewal,4
+24129,2010-10-01,Battery Electric Vehicle (BEV),Original Registration,5
+24129,2010-10-01,Battery Electric Vehicle (BEV),Registration Renewal,3
+24130,2010-11-01,Battery Electric Vehicle (BEV),Registration Renewal,3
+24131,2010-12-01,Battery Electric Vehicle (BEV),Original Registration,5
+24131,2010-12-01,Battery Electric Vehicle (BEV),Registration Renewal,4
+24132,2011-01-01,Battery Electric Vehicle (BEV),Original Registration,4
+24132,2011-01-01,Battery Electric Vehicle (BEV),Registration Renewal,4
+24132,2011-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,2
+24133,2011-02-01,Battery Electric Vehicle (BEV),Original Registration,12
+24133,2011-02-01,Battery Electric Vehicle (BEV),Registration Renewal,9
+24133,2011-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,3
+24134,2011-03-01,Battery Electric Vehicle (BEV),Original Registration,9
+24134,2011-03-01,Battery Electric Vehicle (BEV),Registration Renewal,6
+24134,2011-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,2
+24135,2011-04-01,Battery Electric Vehicle (BEV),Original Registration,42
+24135,2011-04-01,Battery Electric Vehicle (BEV),Registration Renewal,4
+24135,2011-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,3
+24136,2011-05-01,Battery Electric Vehicle (BEV),Original Registration,74
+24136,2011-05-01,Battery Electric Vehicle (BEV),Registration Renewal,7
+24136,2011-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,6
+24137,2011-06-01,Battery Electric Vehicle (BEV),Original Registration,195
+24137,2011-06-01,Battery Electric Vehicle (BEV),Registration Renewal,9
+24137,2011-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,7
+24138,2011-07-01,Battery Electric Vehicle (BEV),Original Registration,223
+24138,2011-07-01,Battery Electric Vehicle (BEV),Registration Renewal,6
+24138,2011-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,2
+24139,2011-08-01,Battery Electric Vehicle (BEV),Original Registration,154
+24139,2011-08-01,Battery Electric Vehicle (BEV),Registration Renewal,11
+24139,2011-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,2
+24140,2011-09-01,Battery Electric Vehicle (BEV),Original Registration,108
+24140,2011-09-01,Battery Electric Vehicle (BEV),Registration Renewal,9
+24140,2011-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,8
+24141,2011-10-01,Battery Electric Vehicle (BEV),Original Registration,103
+24141,2011-10-01,Battery Electric Vehicle (BEV),Registration Renewal,3
+24141,2011-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,29
+24142,2011-11-01,Battery Electric Vehicle (BEV),Original Registration,66
+24142,2011-11-01,Battery Electric Vehicle (BEV),Registration Renewal,8
+24142,2011-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,29
+24143,2011-12-01,Battery Electric Vehicle (BEV),Original Registration,67
+24143,2011-12-01,Battery Electric Vehicle (BEV),Registration Renewal,9
+24143,2011-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,41
+24144,2012-01-01,Battery Electric Vehicle (BEV),Original Registration,60
+24144,2012-01-01,Battery Electric Vehicle (BEV),Registration Renewal,19
+24144,2012-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,28
+24144,2012-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,2
+24145,2012-02-01,Battery Electric Vehicle (BEV),Original Registration,23
+24145,2012-02-01,Battery Electric Vehicle (BEV),Registration Renewal,17
+24145,2012-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,14
+24145,2012-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,4
+24145,2012-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,1
+24146,2012-03-01,Battery Electric Vehicle (BEV),Original Registration,44
+24146,2012-03-01,Battery Electric Vehicle (BEV),Registration Renewal,35
+24146,2012-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,75
+24146,2012-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,3
+24147,2012-04-01,Battery Electric Vehicle (BEV),Original Registration,32
+24147,2012-04-01,Battery Electric Vehicle (BEV),Registration Renewal,104
+24147,2012-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24147,2012-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,88
+24147,2012-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,4
+24148,2012-05-01,Battery Electric Vehicle (BEV),Original Registration,37
+24148,2012-05-01,Battery Electric Vehicle (BEV),Registration Renewal,160
+24148,2012-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,2
+24148,2012-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,81
+24148,2012-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,4
+24149,2012-06-01,Battery Electric Vehicle (BEV),Original Registration,57
+24149,2012-06-01,Battery Electric Vehicle (BEV),Registration Renewal,164
+24149,2012-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,3
+24149,2012-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,66
+24149,2012-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,3
+24150,2012-07-01,Battery Electric Vehicle (BEV),Original Registration,47
+24150,2012-07-01,Battery Electric Vehicle (BEV),Registration Renewal,125
+24150,2012-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,67
+24150,2012-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1
+24151,2012-08-01,Battery Electric Vehicle (BEV),Original Registration,59
+24151,2012-08-01,Battery Electric Vehicle (BEV),Registration Renewal,109
+24151,2012-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,93
+24151,2012-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,10
+24152,2012-09-01,Battery Electric Vehicle (BEV),Original Registration,57
+24152,2012-09-01,Battery Electric Vehicle (BEV),Registration Renewal,91
+24152,2012-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24152,2012-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,105
+24152,2012-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,31
+24153,2012-10-01,Battery Electric Vehicle (BEV),Original Registration,157
+24153,2012-10-01,Battery Electric Vehicle (BEV),Registration Renewal,64
+24153,2012-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24153,2012-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,130
+24153,2012-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,22
+24154,2012-11-01,Battery Electric Vehicle (BEV),Original Registration,174
+24154,2012-11-01,Battery Electric Vehicle (BEV),Registration Renewal,70
+24154,2012-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24154,2012-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,124
+24154,2012-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,36
+24154,2012-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,1
+24155,2012-12-01,Battery Electric Vehicle (BEV),Original Registration,136
+24155,2012-12-01,Battery Electric Vehicle (BEV),Registration Renewal,50
+24155,2012-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24155,2012-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,101
+24155,2012-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,22
+24155,2012-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,1
+24156,2013-01-01,Battery Electric Vehicle (BEV),Original Registration,294
+24156,2013-01-01,Battery Electric Vehicle (BEV),Registration Renewal,55
+24156,2013-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24156,2013-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,88
+24156,2013-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,27
+24156,2013-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,4
+24157,2013-02-01,Battery Electric Vehicle (BEV),Original Registration,185
+24157,2013-02-01,Battery Electric Vehicle (BEV),Registration Renewal,55
+24157,2013-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,3
+24157,2013-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,64
+24157,2013-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,50
+24158,2013-03-01,Battery Electric Vehicle (BEV),Original Registration,220
+24158,2013-03-01,Battery Electric Vehicle (BEV),Registration Renewal,80
+24158,2013-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,2
+24158,2013-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,66
+24158,2013-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,92
+24158,2013-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,2
+24159,2013-04-01,Battery Electric Vehicle (BEV),Original Registration,305
+24159,2013-04-01,Battery Electric Vehicle (BEV),Registration Renewal,135
+24159,2013-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,4
+24159,2013-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,81
+24159,2013-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,92
+24159,2013-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,5
+24160,2013-05-01,Battery Electric Vehicle (BEV),Original Registration,429
+24160,2013-05-01,Battery Electric Vehicle (BEV),Registration Renewal,176
+24160,2013-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,3
+24160,2013-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,77
+24160,2013-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,67
+24160,2013-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,2
+24161,2013-06-01,Battery Electric Vehicle (BEV),Original Registration,366
+24161,2013-06-01,Battery Electric Vehicle (BEV),Registration Renewal,204
+24161,2013-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,5
+24161,2013-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,112
+24161,2013-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,54
+24161,2013-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,2
+24162,2013-07-01,Battery Electric Vehicle (BEV),Original Registration,284
+24162,2013-07-01,Battery Electric Vehicle (BEV),Registration Renewal,201
+24162,2013-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24162,2013-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,110
+24162,2013-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,85
+24162,2013-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,4
+24163,2013-08-01,Battery Electric Vehicle (BEV),Original Registration,349
+24163,2013-08-01,Battery Electric Vehicle (BEV),Registration Renewal,160
+24163,2013-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,5
+24163,2013-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,103
+24163,2013-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,109
+24163,2013-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,4
+24164,2013-09-01,Battery Electric Vehicle (BEV),Original Registration,334
+24164,2013-09-01,Battery Electric Vehicle (BEV),Registration Renewal,218
+24164,2013-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,5
+24164,2013-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,129
+24164,2013-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,132
+24165,2013-10-01,Battery Electric Vehicle (BEV),Original Registration,328
+24165,2013-10-01,Battery Electric Vehicle (BEV),Registration Renewal,192
+24165,2013-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,1
+24165,2013-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,147
+24165,2013-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,141
+24165,2013-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,1
+24166,2013-11-01,Battery Electric Vehicle (BEV),Original Registration,218
+24166,2013-11-01,Battery Electric Vehicle (BEV),Registration Renewal,201
+24166,2013-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,126
+24166,2013-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,120
+24166,2013-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,3
+24167,2013-12-01,Battery Electric Vehicle (BEV),Original Registration,234
+24167,2013-12-01,Battery Electric Vehicle (BEV),Registration Renewal,242
+24167,2013-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,7
+24167,2013-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,135
+24167,2013-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,120
+24167,2013-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,4
+24168,2014-01-01,Battery Electric Vehicle (BEV),Original Registration,279
+24168,2014-01-01,Battery Electric Vehicle (BEV),Registration Renewal,237
+24168,2014-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,2
+24168,2014-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,142
+24168,2014-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,93
+24168,2014-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,5
+24169,2014-02-01,Battery Electric Vehicle (BEV),Original Registration,151
+24169,2014-02-01,Battery Electric Vehicle (BEV),Registration Renewal,211
+24169,2014-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,5
+24169,2014-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,97
+24169,2014-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,99
+24169,2014-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,6
+24170,2014-03-01,Battery Electric Vehicle (BEV),Original Registration,218
+24170,2014-03-01,Battery Electric Vehicle (BEV),Registration Renewal,412
+24170,2014-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,8
+24170,2014-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,78
+24170,2014-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,156
+24170,2014-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,2
+24171,2014-04-01,Battery Electric Vehicle (BEV),Original Registration,253
+24171,2014-04-01,Battery Electric Vehicle (BEV),Registration Renewal,523
+24171,2014-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,5
+24171,2014-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,84
+24171,2014-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,185
+24171,2014-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,1
+24172,2014-05-01,Battery Electric Vehicle (BEV),Original Registration,243
+24172,2014-05-01,Battery Electric Vehicle (BEV),Registration Renewal,566
+24172,2014-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,12
+24172,2014-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,102
+24172,2014-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,162
+24172,2014-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,4
+24173,2014-06-01,Battery Electric Vehicle (BEV),Original Registration,341
+24173,2014-06-01,Battery Electric Vehicle (BEV),Registration Renewal,447
+24173,2014-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,11
+24173,2014-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,148
+24173,2014-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,160
+24173,2014-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,4
+24174,2014-07-01,Battery Electric Vehicle (BEV),Original Registration,320
+24174,2014-07-01,Battery Electric Vehicle (BEV),Registration Renewal,445
+24174,2014-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,14
+24174,2014-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,194
+24174,2014-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,183
+24174,2014-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,5
+24175,2014-08-01,Battery Electric Vehicle (BEV),Original Registration,270
+24175,2014-08-01,Battery Electric Vehicle (BEV),Registration Renewal,439
+24175,2014-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,10
+24175,2014-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,165
+24175,2014-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,184
+24175,2014-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,8
+24176,2014-09-01,Battery Electric Vehicle (BEV),Original Registration,294
+24176,2014-09-01,Battery Electric Vehicle (BEV),Registration Renewal,450
+24176,2014-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,14
+24176,2014-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,134
+24176,2014-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,261
+24176,2014-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,10
+24177,2014-10-01,Battery Electric Vehicle (BEV),Original Registration,519
+24177,2014-10-01,Battery Electric Vehicle (BEV),Registration Renewal,434
+24177,2014-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,20
+24177,2014-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,150
+24177,2014-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,287
+24177,2014-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,13
+24178,2014-11-01,Battery Electric Vehicle (BEV),Original Registration,257
+24178,2014-11-01,Battery Electric Vehicle (BEV),Registration Renewal,400
+24178,2014-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,11
+24178,2014-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,106
+24178,2014-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,229
+24178,2014-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,10
+24179,2014-12-01,Battery Electric Vehicle (BEV),Original Registration,331
+24179,2014-12-01,Battery Electric Vehicle (BEV),Registration Renewal,348
+24179,2014-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,26
+24179,2014-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,122
+24179,2014-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,205
+24179,2014-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,5
+24180,2015-01-01,Battery Electric Vehicle (BEV),Original Registration,338
+24180,2015-01-01,Battery Electric Vehicle (BEV),Registration Renewal,382
+24180,2015-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,25
+24180,2015-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,122
+24180,2015-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,208
+24180,2015-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,9
+24181,2015-02-01,Battery Electric Vehicle (BEV),Original Registration,200
+24181,2015-02-01,Battery Electric Vehicle (BEV),Registration Renewal,398
+24181,2015-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,33
+24181,2015-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,92
+24181,2015-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,191
+24181,2015-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,18
+24182,2015-03-01,Battery Electric Vehicle (BEV),Original Registration,212
+24182,2015-03-01,Battery Electric Vehicle (BEV),Registration Renewal,532
+24182,2015-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,48
+24182,2015-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,121
+24182,2015-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,213
+24182,2015-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,28
+24183,2015-04-01,Battery Electric Vehicle (BEV),Original Registration,336
+24183,2015-04-01,Battery Electric Vehicle (BEV),Registration Renewal,637
+24183,2015-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,68
+24183,2015-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,148
+24183,2015-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,218
+24183,2015-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,27
+24184,2015-05-01,Battery Electric Vehicle (BEV),Original Registration,201
+24184,2015-05-01,Battery Electric Vehicle (BEV),Registration Renewal,583
+24184,2015-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,72
+24184,2015-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,127
+24184,2015-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,273
+24184,2015-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,19
+24185,2015-06-01,Battery Electric Vehicle (BEV),Original Registration,400
+24185,2015-06-01,Battery Electric Vehicle (BEV),Registration Renewal,678
+24185,2015-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,85
+24185,2015-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,204
+24185,2015-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,277
+24185,2015-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,36
+24186,2015-07-01,Battery Electric Vehicle (BEV),Original Registration,518
+24186,2015-07-01,Battery Electric Vehicle (BEV),Registration Renewal,586
+24186,2015-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,104
+24186,2015-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,117
+24186,2015-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,289
+24186,2015-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,33
+24187,2015-08-01,Battery Electric Vehicle (BEV),Original Registration,284
+24187,2015-08-01,Battery Electric Vehicle (BEV),Registration Renewal,693
+24187,2015-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,127
+24187,2015-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,121
+24187,2015-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,321
+24187,2015-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,48
+24188,2015-09-01,Battery Electric Vehicle (BEV),Original Registration,271
+24188,2015-09-01,Battery Electric Vehicle (BEV),Registration Renewal,667
+24188,2015-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,99
+24188,2015-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,140
+24188,2015-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,273
+24188,2015-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,46
+24189,2015-10-01,Battery Electric Vehicle (BEV),Original Registration,352
+24189,2015-10-01,Battery Electric Vehicle (BEV),Registration Renewal,628
+24189,2015-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,94
+24189,2015-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,127
+24189,2015-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,350
+24189,2015-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,45
+24190,2015-11-01,Battery Electric Vehicle (BEV),Original Registration,228
+24190,2015-11-01,Battery Electric Vehicle (BEV),Registration Renewal,618
+24190,2015-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,57
+24190,2015-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,143
+24190,2015-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,310
+24190,2015-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,30
+24191,2015-12-01,Battery Electric Vehicle (BEV),Original Registration,333
+24191,2015-12-01,Battery Electric Vehicle (BEV),Registration Renewal,602
+24191,2015-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,72
+24191,2015-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,184
+24191,2015-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,265
+24191,2015-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,45
+24192,2016-01-01,Battery Electric Vehicle (BEV),Original Registration,290
+24192,2016-01-01,Battery Electric Vehicle (BEV),Registration Renewal,509
+24192,2016-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,81
+24192,2016-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,182
+24192,2016-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,265
+24192,2016-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,41
+24193,2016-02-01,Battery Electric Vehicle (BEV),Original Registration,184
+24193,2016-02-01,Battery Electric Vehicle (BEV),Registration Renewal,652
+24193,2016-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,73
+24193,2016-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,199
+24193,2016-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,315
+24193,2016-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,33
+24194,2016-03-01,Battery Electric Vehicle (BEV),Original Registration,279
+24194,2016-03-01,Battery Electric Vehicle (BEV),Registration Renewal,794
+24194,2016-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,76
+24194,2016-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,255
+24194,2016-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,361
+24194,2016-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,34
+24195,2016-04-01,Battery Electric Vehicle (BEV),Original Registration,342
+24195,2016-04-01,Battery Electric Vehicle (BEV),Registration Renewal,773
+24195,2016-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,66
+24195,2016-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,264
+24195,2016-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,404
+24195,2016-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,35
+24196,2016-05-01,Battery Electric Vehicle (BEV),Original Registration,251
+24196,2016-05-01,Battery Electric Vehicle (BEV),Registration Renewal,880
+24196,2016-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,106
+24196,2016-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,220
+24196,2016-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,337
+24196,2016-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,48
+24197,2016-06-01,Battery Electric Vehicle (BEV),Original Registration,368
+24197,2016-06-01,Battery Electric Vehicle (BEV),Registration Renewal,821
+24197,2016-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,102
+24197,2016-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,271
+24197,2016-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,293
+24197,2016-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,40
+24198,2016-07-01,Battery Electric Vehicle (BEV),Original Registration,357
+24198,2016-07-01,Battery Electric Vehicle (BEV),Registration Renewal,738
+24198,2016-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,74
+24198,2016-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,297
+24198,2016-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,365
+24198,2016-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,53
+24199,2016-08-01,Battery Electric Vehicle (BEV),Original Registration,421
+24199,2016-08-01,Battery Electric Vehicle (BEV),Registration Renewal,937
+24199,2016-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,96
+24199,2016-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,365
+24199,2016-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,485
+24199,2016-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,41
+24200,2016-09-01,Battery Electric Vehicle (BEV),Original Registration,372
+24200,2016-09-01,Battery Electric Vehicle (BEV),Registration Renewal,858
+24200,2016-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,128
+24200,2016-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,305
+24200,2016-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,385
+24200,2016-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,53
+24201,2016-10-01,Battery Electric Vehicle (BEV),Original Registration,567
+24201,2016-10-01,Battery Electric Vehicle (BEV),Registration Renewal,785
+24201,2016-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,152
+24201,2016-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,297
+24201,2016-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,424
+24201,2016-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,43
+24202,2016-11-01,Battery Electric Vehicle (BEV),Original Registration,342
+24202,2016-11-01,Battery Electric Vehicle (BEV),Registration Renewal,815
+24202,2016-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,151
+24202,2016-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,323
+24202,2016-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,451
+24202,2016-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,47
+24203,2016-12-01,Battery Electric Vehicle (BEV),Original Registration,412
+24203,2016-12-01,Battery Electric Vehicle (BEV),Registration Renewal,629
+24203,2016-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,124
+24203,2016-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,357
+24203,2016-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,373
+24203,2016-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,68
+24204,2017-01-01,Battery Electric Vehicle (BEV),Original Registration,569
+24204,2017-01-01,Battery Electric Vehicle (BEV),Registration Renewal,636
+24204,2017-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,193
+24204,2017-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,360
+24204,2017-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,403
+24204,2017-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,70
+24205,2017-02-01,Battery Electric Vehicle (BEV),Original Registration,581
+24205,2017-02-01,Battery Electric Vehicle (BEV),Registration Renewal,511
+24205,2017-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,210
+24205,2017-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,285
+24205,2017-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,342
+24205,2017-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,69
+24206,2017-03-01,Battery Electric Vehicle (BEV),Original Registration,667
+24206,2017-03-01,Battery Electric Vehicle (BEV),Registration Renewal,943
+24206,2017-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,205
+24206,2017-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,313
+24206,2017-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,538
+24206,2017-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,112
+24207,2017-04-01,Battery Electric Vehicle (BEV),Original Registration,772
+24207,2017-04-01,Battery Electric Vehicle (BEV),Registration Renewal,917
+24207,2017-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,196
+24207,2017-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,269
+24207,2017-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,505
+24207,2017-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,80
+24208,2017-05-01,Battery Electric Vehicle (BEV),Original Registration,733
+24208,2017-05-01,Battery Electric Vehicle (BEV),Registration Renewal,1097
+24208,2017-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,197
+24208,2017-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,296
+24208,2017-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,495
+24208,2017-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,112
+24209,2017-06-01,Battery Electric Vehicle (BEV),Original Registration,745
+24209,2017-06-01,Battery Electric Vehicle (BEV),Registration Renewal,1115
+24209,2017-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,152
+24209,2017-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,336
+24209,2017-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,530
+24209,2017-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,113
+24210,2017-07-01,Battery Electric Vehicle (BEV),Original Registration,659
+24210,2017-07-01,Battery Electric Vehicle (BEV),Registration Renewal,807
+24210,2017-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,148
+24210,2017-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,278
+24210,2017-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,489
+24210,2017-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,99
+24211,2017-08-01,Battery Electric Vehicle (BEV),Original Registration,643
+24211,2017-08-01,Battery Electric Vehicle (BEV),Registration Renewal,1204
+24211,2017-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,163
+24211,2017-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,324
+24211,2017-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,713
+24211,2017-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,102
+24212,2017-09-01,Battery Electric Vehicle (BEV),Original Registration,723
+24212,2017-09-01,Battery Electric Vehicle (BEV),Registration Renewal,1053
+24212,2017-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,184
+24212,2017-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,302
+24212,2017-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,528
+24212,2017-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,108
+24213,2017-10-01,Battery Electric Vehicle (BEV),Original Registration,740
+24213,2017-10-01,Battery Electric Vehicle (BEV),Registration Renewal,1223
+24213,2017-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,190
+24213,2017-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,338
+24213,2017-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,809
+24213,2017-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,106
+24214,2017-11-01,Battery Electric Vehicle (BEV),Original Registration,527
+24214,2017-11-01,Battery Electric Vehicle (BEV),Registration Renewal,985
+24214,2017-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,175
+24214,2017-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,305
+24214,2017-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,611
+24214,2017-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,121
+24215,2017-12-01,Battery Electric Vehicle (BEV),Original Registration,564
+24215,2017-12-01,Battery Electric Vehicle (BEV),Registration Renewal,1361
+24215,2017-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,117
+24215,2017-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,311
+24215,2017-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,756
+24215,2017-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,88
+24216,2018-01-01,Battery Electric Vehicle (BEV),Original Registration,737
+24216,2018-01-01,Battery Electric Vehicle (BEV),Registration Renewal,1103
+24216,2018-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,143
+24216,2018-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,470
+24216,2018-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,614
+24216,2018-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,118
+24217,2018-02-01,Battery Electric Vehicle (BEV),Original Registration,383
+24217,2018-02-01,Battery Electric Vehicle (BEV),Registration Renewal,1204
+24217,2018-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,126
+24217,2018-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,340
+24217,2018-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,651
+24217,2018-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,93
+24218,2018-03-01,Battery Electric Vehicle (BEV),Original Registration,662
+24218,2018-03-01,Battery Electric Vehicle (BEV),Registration Renewal,1580
+24218,2018-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,200
+24218,2018-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,401
+24218,2018-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,807
+24218,2018-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,119
+24219,2018-04-01,Battery Electric Vehicle (BEV),Original Registration,732
+24219,2018-04-01,Battery Electric Vehicle (BEV),Registration Renewal,1432
+24219,2018-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,181
+24219,2018-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,396
+24219,2018-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,726
+24219,2018-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,104
+24220,2018-05-01,Battery Electric Vehicle (BEV),Original Registration,1044
+24220,2018-05-01,Battery Electric Vehicle (BEV),Registration Renewal,1676
+24220,2018-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,227
+24220,2018-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,497
+24220,2018-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,732
+24220,2018-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,93
+24221,2018-06-01,Battery Electric Vehicle (BEV),Original Registration,1033
+24221,2018-06-01,Battery Electric Vehicle (BEV),Registration Renewal,1390
+24221,2018-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,213
+24221,2018-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,499
+24221,2018-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,756
+24221,2018-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,135
+24222,2018-07-01,Battery Electric Vehicle (BEV),Original Registration,797
+24222,2018-07-01,Battery Electric Vehicle (BEV),Registration Renewal,1541
+24222,2018-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,250
+24222,2018-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,391
+24222,2018-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,879
+24222,2018-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,122
+24223,2018-08-01,Battery Electric Vehicle (BEV),Original Registration,784
+24223,2018-08-01,Battery Electric Vehicle (BEV),Registration Renewal,1562
+24223,2018-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,235
+24223,2018-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,422
+24223,2018-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,810
+24223,2018-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,108
+24224,2018-09-01,Battery Electric Vehicle (BEV),Original Registration,896
+24224,2018-09-01,Battery Electric Vehicle (BEV),Registration Renewal,1381
+24224,2018-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,197
+24224,2018-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,408
+24224,2018-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,754
+24224,2018-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,103
+24225,2018-10-01,Battery Electric Vehicle (BEV),Original Registration,1744
+24225,2018-10-01,Battery Electric Vehicle (BEV),Registration Renewal,1353
+24225,2018-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,262
+24225,2018-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,424
+24225,2018-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,872
+24225,2018-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,135
+24226,2018-11-01,Battery Electric Vehicle (BEV),Original Registration,1594
+24226,2018-11-01,Battery Electric Vehicle (BEV),Registration Renewal,1368
+24226,2018-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,215
+24226,2018-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,500
+24226,2018-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,863
+24226,2018-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,100
+24227,2018-12-01,Battery Electric Vehicle (BEV),Original Registration,1444
+24227,2018-12-01,Battery Electric Vehicle (BEV),Registration Renewal,1474
+24227,2018-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,234
+24227,2018-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,442
+24227,2018-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1025
+24227,2018-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,116
+24228,2019-01-01,Battery Electric Vehicle (BEV),Original Registration,1750
+24228,2019-01-01,Battery Electric Vehicle (BEV),Registration Renewal,1477
+24228,2019-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,324
+24228,2019-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,493
+24228,2019-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,968
+24228,2019-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,138
+24229,2019-02-01,Battery Electric Vehicle (BEV),Original Registration,798
+24229,2019-02-01,Battery Electric Vehicle (BEV),Registration Renewal,1147
+24229,2019-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,191
+24229,2019-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,229
+24229,2019-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,678
+24229,2019-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,102
+24230,2019-03-01,Battery Electric Vehicle (BEV),Original Registration,616
+24230,2019-03-01,Battery Electric Vehicle (BEV),Registration Renewal,2055
+24230,2019-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,257
+24230,2019-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,314
+24230,2019-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1076
+24230,2019-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,130
+24231,2019-04-01,Battery Electric Vehicle (BEV),Original Registration,1322
+24231,2019-04-01,Battery Electric Vehicle (BEV),Registration Renewal,2482
+24231,2019-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,276
+24231,2019-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,338
+24231,2019-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1262
+24231,2019-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,136
+24232,2019-05-01,Battery Electric Vehicle (BEV),Original Registration,960
+24232,2019-05-01,Battery Electric Vehicle (BEV),Registration Renewal,2149
+24232,2019-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,291
+24232,2019-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,368
+24232,2019-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,985
+24232,2019-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,172
+24233,2019-06-01,Battery Electric Vehicle (BEV),Original Registration,1177
+24233,2019-06-01,Battery Electric Vehicle (BEV),Registration Renewal,1831
+24233,2019-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,313
+24233,2019-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,314
+24233,2019-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,922
+24233,2019-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,146
+24234,2019-07-01,Battery Electric Vehicle (BEV),Original Registration,1333
+24234,2019-07-01,Battery Electric Vehicle (BEV),Registration Renewal,1787
+24234,2019-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,286
+24234,2019-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,356
+24234,2019-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,920
+24234,2019-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,149
+24235,2019-08-01,Battery Electric Vehicle (BEV),Original Registration,1055
+24235,2019-08-01,Battery Electric Vehicle (BEV),Registration Renewal,2401
+24235,2019-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,334
+24235,2019-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,302
+24235,2019-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1197
+24235,2019-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,155
+24236,2019-09-01,Battery Electric Vehicle (BEV),Original Registration,1133
+24236,2019-09-01,Battery Electric Vehicle (BEV),Registration Renewal,2774
+24236,2019-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,385
+24236,2019-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,339
+24236,2019-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1076
+24236,2019-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,146
+24237,2019-10-01,Battery Electric Vehicle (BEV),Original Registration,1911
+24237,2019-10-01,Battery Electric Vehicle (BEV),Registration Renewal,2890
+24237,2019-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,358
+24237,2019-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,357
+24237,2019-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1352
+24237,2019-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,169
+24238,2019-11-01,Battery Electric Vehicle (BEV),Original Registration,653
+24238,2019-11-01,Battery Electric Vehicle (BEV),Registration Renewal,1305
+24238,2019-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,250
+24238,2019-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,273
+24238,2019-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,765
+24238,2019-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,142
+24239,2019-12-01,Battery Electric Vehicle (BEV),Original Registration,995
+24239,2019-12-01,Battery Electric Vehicle (BEV),Registration Renewal,2856
+24239,2019-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,281
+24239,2019-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,278
+24239,2019-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1412
+24239,2019-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,143
+24240,2020-01-01,Battery Electric Vehicle (BEV),Original Registration,2358
+24240,2020-01-01,Battery Electric Vehicle (BEV),Registration Renewal,2376
+24240,2020-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,297
+24240,2020-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,291
+24240,2020-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1285
+24240,2020-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,156
+24241,2020-02-01,Battery Electric Vehicle (BEV),Original Registration,639
+24241,2020-02-01,Battery Electric Vehicle (BEV),Registration Renewal,2077
+24241,2020-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,265
+24241,2020-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,217
+24241,2020-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1059
+24241,2020-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,141
+24242,2020-03-01,Battery Electric Vehicle (BEV),Original Registration,1093
+24242,2020-03-01,Battery Electric Vehicle (BEV),Registration Renewal,2624
+24242,2020-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,263
+24242,2020-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,236
+24242,2020-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1190
+24242,2020-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,142
+24243,2020-04-01,Battery Electric Vehicle (BEV),Original Registration,698
+24243,2020-04-01,Battery Electric Vehicle (BEV),Registration Renewal,2349
+24243,2020-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,104
+24243,2020-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,119
+24243,2020-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1150
+24243,2020-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,57
+24244,2020-05-01,Battery Electric Vehicle (BEV),Original Registration,326
+24244,2020-05-01,Battery Electric Vehicle (BEV),Registration Renewal,2807
+24244,2020-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,112
+24244,2020-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,116
+24244,2020-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1179
+24244,2020-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,73
+24245,2020-06-01,Battery Electric Vehicle (BEV),Original Registration,572
+24245,2020-06-01,Battery Electric Vehicle (BEV),Registration Renewal,2314
+24245,2020-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,240
+24245,2020-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,204
+24245,2020-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,948
+24245,2020-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,129
+24246,2020-07-01,Battery Electric Vehicle (BEV),Original Registration,1710
+24246,2020-07-01,Battery Electric Vehicle (BEV),Registration Renewal,1987
+24246,2020-07-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,262
+24246,2020-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,215
+24246,2020-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,888
+24246,2020-07-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,155
+24247,2020-08-01,Battery Electric Vehicle (BEV),Original Registration,873
+24247,2020-08-01,Battery Electric Vehicle (BEV),Registration Renewal,3408
+24247,2020-08-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,301
+24247,2020-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,244
+24247,2020-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1483
+24247,2020-08-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,159
+24248,2020-09-01,Battery Electric Vehicle (BEV),Original Registration,905
+24248,2020-09-01,Battery Electric Vehicle (BEV),Registration Renewal,4723
+24248,2020-09-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,288
+24248,2020-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,279
+24248,2020-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1473
+24248,2020-09-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,166
+24249,2020-10-01,Battery Electric Vehicle (BEV),Original Registration,1254
+24249,2020-10-01,Battery Electric Vehicle (BEV),Registration Renewal,3332
+24249,2020-10-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,320
+24249,2020-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,350
+24249,2020-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1377
+24249,2020-10-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,164
+24250,2020-11-01,Battery Electric Vehicle (BEV),Original Registration,1645
+24250,2020-11-01,Battery Electric Vehicle (BEV),Registration Renewal,3684
+24250,2020-11-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,232
+24250,2020-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,234
+24250,2020-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1527
+24250,2020-11-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,120
+24251,2020-12-01,Battery Electric Vehicle (BEV),Original Registration,1176
+24251,2020-12-01,Battery Electric Vehicle (BEV),Registration Renewal,4250
+24251,2020-12-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,266
+24251,2020-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,346
+24251,2020-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1591
+24251,2020-12-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,156
+24252,2021-01-01,Battery Electric Vehicle (BEV),Original Registration,1738
+24252,2021-01-01,Battery Electric Vehicle (BEV),Registration Renewal,2664
+24252,2021-01-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,290
+24252,2021-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,349
+24252,2021-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1296
+24252,2021-01-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,169
+24253,2021-02-01,Battery Electric Vehicle (BEV),Original Registration,1081
+24253,2021-02-01,Battery Electric Vehicle (BEV),Registration Renewal,2759
+24253,2021-02-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,274
+24253,2021-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,278
+24253,2021-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1153
+24253,2021-02-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,174
+24254,2021-03-01,Battery Electric Vehicle (BEV),Original Registration,1106
+24254,2021-03-01,Battery Electric Vehicle (BEV),Registration Renewal,3264
+24254,2021-03-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,411
+24254,2021-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,365
+24254,2021-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1323
+24254,2021-03-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,206
+24255,2021-04-01,Battery Electric Vehicle (BEV),Original Registration,2062
+24255,2021-04-01,Battery Electric Vehicle (BEV),Registration Renewal,3035
+24255,2021-04-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,417
+24255,2021-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,438
+24255,2021-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1348
+24255,2021-04-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,222
+24256,2021-05-01,Battery Electric Vehicle (BEV),Original Registration,1549
+24256,2021-05-01,Battery Electric Vehicle (BEV),Registration Renewal,3621
+24256,2021-05-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,370
+24256,2021-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,466
+24256,2021-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1260
+24256,2021-05-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,191
+24257,2021-06-01,Battery Electric Vehicle (BEV),Original Registration,1445
+24257,2021-06-01,Battery Electric Vehicle (BEV),Registration Renewal,3619
+24257,2021-06-01,Battery Electric Vehicle (BEV),Registration at time of Transfer,414
+24257,2021-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Original Registration,588
+24257,2021-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration Renewal,1221
+24257,2021-06-01,Plug-in Hybrid Electric Vehicle (PHEV),Registration at time of Transfer,195
